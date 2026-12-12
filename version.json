@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
+  "versionCode": 15,
+  "versionName": "2.4",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "المؤشر صار يتحرك بين العناصر بالريموت بدل ما تتحرك الأقسام تحته"
+  "notes": "المؤشر بيتحرك بالريموت وبيختفي باللمس، ما عاد في إطار ثابت عالرئيسية"
 }
