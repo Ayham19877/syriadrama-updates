@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
+  "versionCode": 12,
+  "versionName": "2.1",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "إصلاح الشاشة السوداء بملء الشاشة + شعار شركة شاهين بقسم حول"
+  "notes": "زر تحديث وسحب مسلسلات جديدة بالإعدادات"
 }
