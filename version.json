@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
+  "versionCode": 13,
+  "versionName": "2.2",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "زر تحديث وسحب مسلسلات جديدة بالإعدادات"
+  "notes": "سحب مسلسلات جديدة تلقائياً عند كل فتح + شارة جديد بتروح بس تفتح المسلسل"
 }
