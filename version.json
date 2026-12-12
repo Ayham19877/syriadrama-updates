@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "4.3",
+  "versionCode": 35,
+  "versionName": "4.4",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "خانة كتابة اسم المسلسل والبحث صارت تفتح الكيبورد"
+  "notes": "ملء الشاشة عالبوكس بيخفي القائمة الجانبية وكل شي إلا الفيديو"
 }
