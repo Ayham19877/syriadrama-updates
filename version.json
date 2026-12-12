@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
+  "versionCode": 14,
+  "versionName": "2.3",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "سحب مسلسلات جديدة تلقائياً عند كل فتح + شارة جديد بتروح بس تفتح المسلسل"
+  "notes": "المؤشر صار يتحرك بين العناصر بالريموت بدل ما تتحرك الأقسام تحته"
 }
