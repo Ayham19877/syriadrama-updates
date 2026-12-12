@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "2.0",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "ملء شاشة حقيقي: الفيديو بياخد الشاشة كلها بالعرض"
+  "notes": "إصلاح الشاشة السوداء بملء الشاشة + شعار شركة شاهين بقسم حول"
 }
