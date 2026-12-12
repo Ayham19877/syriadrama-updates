@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
+  "versionCode": 18,
+  "versionName": "2.7",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "ملء الشاشة على البوكس: الفيديو بياخد الشاشة كلها بلا قائمة جانبية"
+  "notes": "مؤشر الريموت أنضف: بيتحرك بين البطاقات بخط مستقيم وبطاقات أصغر عالتلفزيون"
 }
