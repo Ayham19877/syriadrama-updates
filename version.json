@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "4.6",
+  "versionCode": 38,
+  "versionName": "4.7",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "تكبير ملء الشاشة عالبوكس على قياس الفيديو نفسه"
+  "notes": "ملء الشاشة عالبوكس بتكبير الصفحة نفسها"
 }
