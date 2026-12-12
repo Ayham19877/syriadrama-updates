@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "3.0",
+  "versionCode": 22,
+  "versionName": "3.1",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "ملء الشاشة بيكبر المشغل فعلياً والمؤشر بيبين على زر الخروج"
+  "notes": "التطبيق صار يبين مرة وحدة بشاشة التطبيقات + المؤشر عالشمال ثابت بصفّه"
 }
