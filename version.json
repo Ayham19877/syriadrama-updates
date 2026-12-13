@@ -1,6 +1,6 @@
 {
-  "versionCode": 73,
-  "versionName": "8.2",
+  "versionCode": 74,
+  "versionName": "8.3",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "صفحة المشغل أخف: إخفاء التعليقات والاقتراحات تحت الفيديو"
+  "notes": "ملء الشاشة عالبوكس بيغطي الشاشة كلها بلا شريط أسود"
 }
