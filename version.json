@@ -1,6 +1,6 @@
 {
-  "versionCode": 51,
-  "versionName": "6.0",
+  "versionCode": 52,
+  "versionName": "6.1",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "الدقة أوتو عهوى النت، ومكانك بالقائمة بينحفظ فعلاً"
+  "notes": "تخطي الدعايات تلقائياً أول ما يبين زر التخطي"
 }
