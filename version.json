@@ -1,6 +1,6 @@
 {
-  "versionCode": 90,
-  "versionName": "9.9",
+  "versionCode": 91,
+  "versionName": "10.0",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "العميل بيسحب النسخة السورية لأيمن زيدان"
+  "notes": "الرجوع للرئيسية بيرجع المؤشر لنفس المسلسل"
 }
