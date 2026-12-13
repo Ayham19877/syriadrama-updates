@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "5.0",
+  "versionCode": 42,
+  "versionName": "5.1",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "زر ملء الشاشة بيكبس زر يوتيوب نفسه"
+  "notes": "ملء الشاشة عالبوكس بتكبير المشغل نفسه"
 }
