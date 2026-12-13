@@ -1,6 +1,6 @@
 {
-  "versionCode": 100,
-  "versionName": "11.0",
+  "versionCode": 101,
+  "versionName": "11.1",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "حل نهائي للمؤشر: تنقل بالصفوف والأعمدة بكل الشاشات"
+  "notes": "فحص سمارت تيوب بيشتغل صح وما عاد يطلب تثبيته إذا موجود"
 }
