@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "5.3",
+  "versionCode": 45,
+  "versionName": "5.4",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "يمين وشمال بالريموت بيقدموا وبيرجعوا 10 ثواني بملء الشاشة"
+  "notes": "بيحفظ وين وقفت بالحلقة وبيرجعك لنفس المكان"
 }
