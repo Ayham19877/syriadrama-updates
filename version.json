@@ -1,6 +1,6 @@
 {
-  "versionCode": 74,
-  "versionName": "8.3",
+  "versionCode": 75,
+  "versionName": "8.4",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "ملء الشاشة عالبوكس بيغطي الشاشة كلها بلا شريط أسود"
+  "notes": "المشغل الداخلي صار الافتراضي: الحلقة بتشتغل فوراً جوا التطبيق"
 }
