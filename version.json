@@ -1,6 +1,6 @@
 {
-  "versionCode": 57,
-  "versionName": "6.6",
+  "versionCode": 58,
+  "versionName": "6.7",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "المؤشر يمين وشمال بيتحرك بالترتيب بلا خربطة"
+  "notes": "التقديم 5 ثواني بالكبسة وبحد أقصى 30 حتى ما يعلق"
 }
