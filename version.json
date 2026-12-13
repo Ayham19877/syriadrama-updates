@@ -1,6 +1,6 @@
 {
-  "versionCode": 80,
-  "versionName": "8.9",
+  "versionCode": 81,
+  "versionName": "9.0",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "رجع فتح الحلقة فوراً بيوتيوب"
+  "notes": "الحلقة بتفتح بسمارت تيوب إذا موجود، بلا دعايات"
 }
