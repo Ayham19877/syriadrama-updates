@@ -1,6 +1,6 @@
 {
-  "versionCode": 99,
-  "versionName": "10.8",
+  "versionCode": 100,
+  "versionName": "11.0",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "مؤشر أكمل المشاهدة بيمشي بالترتيب لآخر الشريط"
+  "notes": "حل نهائي للمؤشر: تنقل بالصفوف والأعمدة بكل الشاشات"
 }
