@@ -1,6 +1,6 @@
 {
-  "versionCode": 63,
-  "versionName": "7.2",
+  "versionCode": 64,
+  "versionName": "7.3",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "مراقب الدعايات صار خفيف حتى ما يقطع الحلقات"
+  "notes": "إذا طلع خطأ المشغل بيعيد تحميل الحلقة لحاله من مكانك"
 }
