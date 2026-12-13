@@ -1,6 +1,6 @@
 {
-  "versionCode": 81,
-  "versionName": "9.0",
+  "versionCode": 82,
+  "versionName": "9.1",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "الحلقة بتفتح بسمارت تيوب إذا موجود، بلا دعايات"
+  "notes": "المؤشر بيوقف عالحلقة الأولى أول ما تفوت عالمسلسل"
 }
