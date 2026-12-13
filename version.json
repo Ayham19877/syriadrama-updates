@@ -1,6 +1,6 @@
 {
-  "versionCode": 56,
-  "versionName": "6.5",
+  "versionCode": 57,
+  "versionName": "6.6",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "زر Skip بينكبس بلمسة حقيقية، وتاج ما عاد يسحب تاج من شوك"
+  "notes": "المؤشر يمين وشمال بيتحرك بالترتيب بلا خربطة"
 }
