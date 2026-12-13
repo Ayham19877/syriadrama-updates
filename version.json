@@ -1,6 +1,6 @@
 {
-  "versionCode": 101,
-  "versionName": "11.1",
+  "versionCode": 102,
+  "versionName": "11.2",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "فحص سمارت تيوب بيشتغل صح وما عاد يطلب تثبيته إذا موجود"
+  "notes": "المؤشر ما بيعلق بأي مكان"
 }
