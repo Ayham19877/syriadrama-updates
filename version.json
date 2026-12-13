@@ -1,6 +1,6 @@
 {
-  "versionCode": 48,
-  "versionName": "5.7",
+  "versionCode": 49,
+  "versionName": "5.8",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "سحب حلقات أكمل ومؤشر أثبت وقت النزول"
+  "notes": "الدقة تلقائية لحد 720 حتى ما يقطع لا عالتلفون ولا عالبوكس"
 }
