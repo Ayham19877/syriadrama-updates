@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "5.2",
+  "versionCode": 44,
+  "versionName": "5.3",
   "apkUrl": "https://raw.githubusercontent.com/Ayham19877/syriadrama-updates/main/SyriaDrama.apk",
-  "notes": "ملء الشاشة: كبسة عالفيديو لإظهار أزرار يوتيوب ثم كبسة زر ملء الشاشة"
+  "notes": "يمين وشمال بالريموت بيقدموا وبيرجعوا 10 ثواني بملء الشاشة"
 }
